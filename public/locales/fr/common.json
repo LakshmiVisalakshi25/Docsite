@@ -1,0 +1,17 @@
+{
+  "search": "Rechercher...",
+  "no_results": "Aucun résultat",
+  "edit_page": "Modifier sur GitHub",
+  "feedback_title": "Cette page était-elle utile?",
+  "feedback_placeholder": "Partagez vos commentaires...",
+  "feedback_submit": "Envoyer",
+  "feedback_success": "Merci pour vos commentaires!",
+  "table_of_contents": "Sur cette page",
+  "version": "Version",
+  "language": "Langue",
+  "toggle_theme": "Changer le thème",
+  "copy_code": "Copier",
+  "copied": "Copié!",
+  "api_reference": "Référence API",
+  "documentation": "Documentation"
+}

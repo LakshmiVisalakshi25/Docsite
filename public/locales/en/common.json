@@ -1,0 +1,17 @@
+{
+  "search": "Search docs...",
+  "no_results": "No results found",
+  "edit_page": "Edit this page on GitHub",
+  "feedback_title": "Was this page helpful?",
+  "feedback_placeholder": "Share your feedback...",
+  "feedback_submit": "Submit Feedback",
+  "feedback_success": "Thank you for your feedback!",
+  "table_of_contents": "On this page",
+  "version": "Version",
+  "language": "Language",
+  "toggle_theme": "Toggle theme",
+  "copy_code": "Copy",
+  "copied": "Copied!",
+  "api_reference": "API Reference",
+  "documentation": "Documentation"
+}

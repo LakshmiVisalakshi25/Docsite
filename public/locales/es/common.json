@@ -1,0 +1,17 @@
+{
+  "search": "Buscar docs...",
+  "no_results": "No se encontraron resultados",
+  "edit_page": "Editar esta página en GitHub",
+  "feedback_title": "¿Fue útil esta página?",
+  "feedback_placeholder": "Comparte tu opinión...",
+  "feedback_submit": "Enviar comentarios",
+  "feedback_success": "¡Gracias por tus comentarios!",
+  "table_of_contents": "En esta página",
+  "version": "Versión",
+  "language": "Idioma",
+  "toggle_theme": "Cambiar tema",
+  "copy_code": "Copiar",
+  "copied": "¡Copiado!",
+  "api_reference": "Referencia de API",
+  "documentation": "Documentación"
+}
